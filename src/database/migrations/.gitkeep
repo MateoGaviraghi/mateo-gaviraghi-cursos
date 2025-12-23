@@ -1,0 +1,2 @@
+// Carpeta para migraciones de TypeORM
+// Las migraciones se generarán después de crear las entidades
